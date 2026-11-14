@@ -1,1 +1,22 @@
-# Alecki_coder
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=root%40alecki-coder%3A~%23+.%2Finit_recon.sh;Penetration+Tester+%7C+Offensive+Security;Network+Exploitation+%26+Privilege+Escalation;Progress+Behind+Silence..." alt="Typing SVG" />
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=alecki-coder&color=00FF41&style=flat-square&label=TARGET+HITS" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/ACCESS-ROOT-00FF41?style=flat-square&logo=kalilinux&logoColor=black" alt="Root Access" />
+  <img src="https://img.shields.io/badge/OPSEC-ACTIVE-0d1117?style=flat-square&color=00FF41" alt="OpSec" />
+</p>
+
+---
+
+### `> whoami`
+```bash
+┌──(root㉿alecki-coder)-[~]
+└─# cat /etc/profile.d/bio.txt
+
+[+] Handle      : alecki-coder
+[+] Role        : Penetration Tester & Cybersecurity Researcher
+[+] Environment : Kali Linux / Ubuntu / Bash
+[+] Focus       : Network Reconnaissance, Vulnerability Analysis, Privilege Escalation & Exploit Vectors
+[+] Philosophy  : "Break it to understand it. Secure it before they find it."
