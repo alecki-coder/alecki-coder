@@ -20,3 +20,25 @@
 [+] Environment : Kali Linux / Ubuntu / Bash
 [+] Focus       : Network Reconnaissance, Vulnerability Analysis, Privilege Escalation & Exploit Vectors
 [+] Philosophy  : "Break it to understand it. Secure it before they find it."
+```
+
+---
+
+### `> ls ~/projects`
+
+I'm building a portfolio of recon and security-testing tools in Python, shipping one at a time.
+
+| Tool | Description | Status |
+|------|-------------|--------|
+| [subdomain-enumerator](https://github.com/alecki-coder/subdomain-enumerator) | crt.sh + multithreaded DNS brute force with wildcard detection | ✅ v0.1.0 |
+| async port scanner | Banner grabbing and service fingerprinting | 🔜 Next |
+| HTTP security headers auditor | Scored report on CSP, HSTS, cookie flags | 🔜 Planned |
+| Recon pipeline | Chains my tools into one report | 🔜 Planned |
+
+---
+
+### `> cat ethics.txt`
+
+Everything I publish is for education and authorized testing only. I only test targets I own or labs built for it, like DVWA, Juice Shop, TryHackMe and HackTheBox.
+
+⭐ Star a repo if it's useful to you. Issues and suggestions are welcome.
