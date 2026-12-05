@@ -30,6 +30,7 @@ I'm building a portfolio of recon and security-testing tools in Python, shipping
 
 | Tool | Description | Status |
 |------|-------------|--------|
+| [security-toolkit](https://github.com/alecki-coder/security-toolkit) | Unified CLI bundling all 5 tools below into one clone | ✅ v1.0.0 |
 | [subdomain-enumerator](https://github.com/alecki-coder/subdomain-enumerator) | crt.sh + multithreaded DNS brute force with wildcard detection | ✅ v0.1.0 |
 | [async-port-scanner](https://github.com/alecki-coder/async-port-scanner) | Async TCP scanner with banner grabbing, stealth and aggressive modes, OS guess | ✅ v0.1.0 |
 | [headers-auditor](https://github.com/alecki-coder/headers-auditor) | Scored A-F report on CSP, HSTS, cookie flags and info disclosure | ✅ v0.1.0 |
