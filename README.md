@@ -33,7 +33,7 @@ I'm building a portfolio of recon and security-testing tools in Python, shipping
 | [subdomain-enumerator](https://github.com/alecki-coder/subdomain-enumerator) | crt.sh + multithreaded DNS brute force with wildcard detection | ✅ v0.1.0 |
 | [async-port-scanner](https://github.com/alecki-coder/async-port-scanner) | Async TCP scanner with banner grabbing, stealth and aggressive modes, OS guess | ✅ v0.1.0 |
 | [headers-auditor](https://github.com/alecki-coder/headers-auditor) | Scored A-F report on CSP, HSTS, cookie flags and info disclosure | ✅ v0.1.0 |
-| CVE lookup | Matches scan banners against NVD for known vulnerabilities | 🔨 Building |
+| [cve-lookup](https://github.com/alecki-coder/cve-lookup) | Matches scan banners against NVD for known vulnerabilities and CVSS scores | ✅ v0.1.0 |
 | Recon pipeline | Chains my tools into one report | 🔜 Planned |
 
 ---
