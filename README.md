@@ -34,7 +34,7 @@ I'm building a portfolio of recon and security-testing tools in Python, shipping
 | [async-port-scanner](https://github.com/alecki-coder/async-port-scanner) | Async TCP scanner with banner grabbing, stealth and aggressive modes, OS guess | ✅ v0.1.0 |
 | [headers-auditor](https://github.com/alecki-coder/headers-auditor) | Scored A-F report on CSP, HSTS, cookie flags and info disclosure | ✅ v0.1.0 |
 | [cve-lookup](https://github.com/alecki-coder/cve-lookup) | Matches scan banners against NVD for known vulnerabilities and CVSS scores | ✅ v0.1.0 |
-| Recon pipeline | Chains my tools into one report | 🔜 Planned |
+| [recon-pipeline](https://github.com/alecki-coder/recon-pipeline) | Chains all four tools above into one Markdown recon report | ✅ v0.1.0 |
 
 ---
 
